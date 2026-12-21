@@ -31,8 +31,8 @@ BridgeLabz-training/
 │   ├── SimpleInterest.java
 │   ├── PerimeterOfRectangle.java
 │   ├── PowerCalculation.java
-│   ├── AverageOfThreeNumbers.java
-│   └── KilometersToMiles.java
+│   ├── AvgOfThreeNum.java
+│   └── KmToMiles.java
 │
 ├── .gitignore
 └── README.md
